@@ -380,7 +380,7 @@ def train_financial_quantum_model(model, train_loader, val_loader, feature_names
     criterion = nn.MSELoss()
     
     # Learning rate scheduler to reduce LR on plateau
-    scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=5, verbose=True)
+    scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=5)
     
     # Track metrics
     train_losses = []

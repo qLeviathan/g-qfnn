@@ -607,7 +607,7 @@ def train_enhanced_model(model, train_loader, val_loader, feature_names=None,
     
     # Initialize learning rate scheduler
     scheduler = optim.lr_scheduler.ReduceLROnPlateau(
-        optimizer, mode='min', factor=0.5, patience=patience//2, verbose=True
+        optimizer, mode='min', factor=0.5, patience=patience//2
     )
     
     # Initialize early stopping
