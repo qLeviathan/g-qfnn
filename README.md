@@ -1,3 +1,5 @@
+Note: This is AI GENERATED CONTENT
+
 # Physics-First Quantum Field Neural Networks
 
 Greetings,
